@@ -1,0 +1,141 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.neonpong"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- WiFi multiplayer permissions -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:6:5-67
+12-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+13-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:7:5-76
+13-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:7:22-73
+14    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+14-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:8:5-79
+14-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:8:22-76
+15    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+15-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:9:5-76
+15-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:9:22-73
+16
+17    <!-- Vibration permission for haptic feedback -->
+18    <uses-permission android:name="android.permission.VIBRATE" />
+18-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:12:5-66
+18-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:12:22-63
+19
+20    <permission
+20-->[androidx.core:core:1.12.0] /home/hakader/.gradle/caches/transforms-3/83f2fc7319cba1cb402182b9aad9bc64/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+21        android:name="com.example.neonpong.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+21-->[androidx.core:core:1.12.0] /home/hakader/.gradle/caches/transforms-3/83f2fc7319cba1cb402182b9aad9bc64/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+22        android:protectionLevel="signature" />
+22-->[androidx.core:core:1.12.0] /home/hakader/.gradle/caches/transforms-3/83f2fc7319cba1cb402182b9aad9bc64/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+23
+24    <uses-permission android:name="com.example.neonpong.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+24-->[androidx.core:core:1.12.0] /home/hakader/.gradle/caches/transforms-3/83f2fc7319cba1cb402182b9aad9bc64/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+24-->[androidx.core:core:1.12.0] /home/hakader/.gradle/caches/transforms-3/83f2fc7319cba1cb402182b9aad9bc64/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+25
+26    <application
+26-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:14:5-55:19
+27        android:allowBackup="true"
+27-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:15:9-35
+28        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+28-->[androidx.core:core:1.12.0] /home/hakader/.gradle/caches/transforms-3/83f2fc7319cba1cb402182b9aad9bc64/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+29        android:debuggable="true"
+30        android:extractNativeLibs="false"
+31        android:icon="@mipmap/ic_launcher"
+31-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:16:9-43
+32        android:label="@string/app_name"
+32-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:17:9-41
+33        android:theme="@style/AppTheme" >
+33-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:18:9-40
+34
+35        <!-- Menu Activity - Main Launcher -->
+36        <activity
+36-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:21:9-30:20
+37            android:name="com.example.neonpong.MenuActivity"
+37-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:22:13-41
+38            android:exported="true"
+38-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:25:13-36
+39            android:screenOrientation="portrait"
+39-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:23:13-49
+40            android:theme="@style/Theme.AppCompat.NoActionBar" >
+40-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:24:13-63
+41            <intent-filter>
+41-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:26:13-29:29
+42                <action android:name="android.intent.action.MAIN" />
+42-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:27:17-69
+42-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:27:25-66
+43
+44                <category android:name="android.intent.category.LAUNCHER" />
+44-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:28:17-77
+44-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:28:27-74
+45            </intent-filter>
+46        </activity>
+47
+48        <!-- WiFi Lobby Activity -->
+49        <activity
+49-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:33:9-38:20
+50            android:name="com.example.neonpong.WiFiLobbyActivity"
+50-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:34:13-46
+51            android:exported="false"
+51-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:37:13-37
+52            android:screenOrientation="portrait"
+52-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:35:13-49
+53            android:theme="@style/Theme.AppCompat.NoActionBar" >
+53-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:36:13-63
+54        </activity>
+55
+56        <!-- Settings Activity -->
+57        <activity
+57-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:41:9-46:20
+58            android:name="com.example.neonpong.SettingsActivity"
+58-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:42:13-45
+59            android:exported="false"
+59-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:45:13-37
+60            android:screenOrientation="portrait"
+60-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:43:13-49
+61            android:theme="@style/Theme.AppCompat.NoActionBar" >
+61-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:44:13-63
+62        </activity>
+63
+64        <!-- Game Activity -->
+65        <activity
+65-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:49:9-54:20
+66            android:name="com.example.neonpong.MainActivity"
+66-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:50:13-41
+67            android:exported="false"
+67-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:53:13-37
+68            android:screenOrientation="portrait"
+68-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:51:13-49
+69            android:theme="@style/Theme.AppCompat.NoActionBar" >
+69-->/home/hakader/Desktop/FirstAndroidGame/app/src/main/AndroidManifest.xml:52:13-63
+70        </activity>
+71
+72        <provider
+72-->[androidx.emoji2:emoji2:1.2.0] /home/hakader/.gradle/caches/transforms-3/aa47d3078febe345040a91601f37b8f2/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+73            android:name="androidx.startup.InitializationProvider"
+73-->[androidx.emoji2:emoji2:1.2.0] /home/hakader/.gradle/caches/transforms-3/aa47d3078febe345040a91601f37b8f2/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+74            android:authorities="com.example.neonpong.androidx-startup"
+74-->[androidx.emoji2:emoji2:1.2.0] /home/hakader/.gradle/caches/transforms-3/aa47d3078febe345040a91601f37b8f2/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+75            android:exported="false" >
+75-->[androidx.emoji2:emoji2:1.2.0] /home/hakader/.gradle/caches/transforms-3/aa47d3078febe345040a91601f37b8f2/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+76            <meta-data
+76-->[androidx.emoji2:emoji2:1.2.0] /home/hakader/.gradle/caches/transforms-3/aa47d3078febe345040a91601f37b8f2/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+77                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+77-->[androidx.emoji2:emoji2:1.2.0] /home/hakader/.gradle/caches/transforms-3/aa47d3078febe345040a91601f37b8f2/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+78                android:value="androidx.startup" />
+78-->[androidx.emoji2:emoji2:1.2.0] /home/hakader/.gradle/caches/transforms-3/aa47d3078febe345040a91601f37b8f2/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+79            <meta-data
+79-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/hakader/.gradle/caches/transforms-3/84913791a191c91dcb79a340416b5455/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+80                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+80-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/hakader/.gradle/caches/transforms-3/84913791a191c91dcb79a340416b5455/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+81                android:value="androidx.startup" />
+81-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/hakader/.gradle/caches/transforms-3/84913791a191c91dcb79a340416b5455/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+82        </provider>
+83    </application>
+84
+85</manifest>
